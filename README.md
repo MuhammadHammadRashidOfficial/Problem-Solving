@@ -16,6 +16,10 @@ A collection of simple code snippets and solutions to common programming problem
 
 ### 📚 Topics
 
+- Basic print outputs
+- if-else conditions
+- For/While loops
+- Functions
 - Basic arithmetic operations
 - Recursion
 - Multithreading
