@@ -14,11 +14,9 @@ void printSwappedNumbers(int a, int b) {
 }
 void swapTwoNumbers(int &a, int &b) {
   input(a, b);
-    
   int temp = a;
   a = b;
-  b = temp;
-    
+  b = temp; 
   printSwappedNumbers(a, b);
 }
 
