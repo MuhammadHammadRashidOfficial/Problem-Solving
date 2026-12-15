@@ -1,12 +1,12 @@
-class min {
+class minimumNumberInArray {
     public static void main(String[] args) {
-        int[] arr = {5, 9, 2, 4, 7};
-        int min = arr[0];
-        for (int i = 1; i < arr.length; i++) {
-          if (arr[i] < min) {
-            min = arr[i];
+        int[] array = {5, 9, 2, 4, 7};
+        int minimumNumber = array[0];
+        for (int i = 1; i < array.length; i++) {
+          if (array[i] < minimumNumber) {
+            minimumNumber = array[i];
           }
         }
-        System.out.println("The minimum value in the array is: " + min);
+        System.out.println("The minimum value in the array is: " + minimumNumber);
     }
 }
